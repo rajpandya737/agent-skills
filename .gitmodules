@@ -1,0 +1,6 @@
+[submodule "astra"]
+	path = upstream/astra-frontend-design
+	url = https://github.com/Enixes/astra-frontend-design.git
+[submodule "figma"]
+	path = upstream/openai-skills
+	url = https://github.com/openai/skills.git
