@@ -32,6 +32,7 @@ These paths install skills for local clients. Cloud sessions and API integration
 
 | Skill | Source and requirements |
 | --- | --- |
+| `review-loop` | Reviews a diff with the model that handled the preceding work, fixes verified bugs, and rechecks the fixes. Adapted from [Theo Browne's review loop](https://github.com/t3dotgg/tstack/blob/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills/sol-loop/SKILL.md). |
 | `unslop` | The local writing skill, kept in this repo. |
 | `astra-frontend-design` | The pinned [upstream frontend skill](https://github.com/Enixes/astra-frontend-design). It was written for Codex and Astra. Browser checks and image work depend on the tools available in the client. |
 | `reverse-engineer-anything` | The installed REA 6.7.0 skill, kept here with its [MIT license](skills/reverse-engineer-anything/LICENSE). Workflows that call REA need its separate CLI or MCP server and, for some formats, an analysis provider. [REA](https://github.com/morluto/rea) |
