@@ -4,23 +4,21 @@ My personal Agent Skills collection. Each skill is a folder with a `SKILL.md` an
 
 ## Set up a new machine
 
-Install Git and Python 3.9 or later. Use a GitHub SSH key or HTTPS credentials that already have access to this private repo.
+With Git, Node.js 22.20 or later, and a GitHub SSH key that can read this private repo, run this from any folder.
 
 ```sh
-git clone git@github.com:rajpandya737/agent-skills.git
-cd agent-skills
-python3 install.py
+npx skills@1.10.1 add git@github.com:rajpandya737/agent-skills.git -g -a codex claude-code antigravity -y
 ```
 
-If you use HTTPS, clone with `git clone https://github.com/rajpandya737/agent-skills.git`.
+For HTTPS credentials, use `https://github.com/rajpandya737/agent-skills.git` as the source. The command installs the whole collection for your user. It can replace skills with the same names, so save any local edits you want to keep before running it.
 
-On Windows, use `py -3 install.py` in PowerShell. The installer fetches the pinned upstream skills as needed and copies them into the following folders.
-
-| Client | Personal skills folder |
+| Client | Where it reads these skills |
 | --- | --- |
-| OpenAI Codex, Meta Muse Code, and Google Gemini CLI | `~/.agents/skills/` |
-| Anthropic Claude Code | `~/.claude/skills/` or `$CLAUDE_CONFIG_DIR/skills/` |
-| Google Antigravity app and CLI | `~/.gemini/config/skills/` |
+| OpenAI Codex, Meta Muse Code, and Google Gemini CLI | The shared copy in `~/.agents/skills/` |
+| Anthropic Claude Code | Links in `~/.claude/skills/` |
+| Google Antigravity app and CLI | Links in `~/.gemini/config/skills/` |
+
+Muse Code and Gemini CLI both read the directory populated by the `codex` target. On systems where directory links are unavailable, add `--copy` to install separate copies. [Installer reference](https://github.com/vercel-labs/skills/blob/v1.10.1/docs/commands.md)
 
 Start a new session after installing. In Codex, select `$unslop`. In Claude Code, Muse Code, or Antigravity, use `/unslop`. In Gemini CLI, check `/skills list` and ask Gemini to use the `unslop` skill.
 
@@ -37,26 +35,16 @@ These paths install skills for local clients. Cloud sessions and API integration
 | `unslop` | The local writing skill, kept in this repo. |
 | `astra-frontend-design` | The pinned [upstream frontend skill](https://github.com/Enixes/astra-frontend-design). It was written for Codex and Astra. Browser checks and image work depend on the tools available in the client. |
 | `reverse-engineer-anything` | The installed REA 6.7.0 skill, kept here with its [MIT license](skills/reverse-engineer-anything/LICENSE). Workflows that call REA need its separate CLI or MCP server and, for some formats, an analysis provider. [REA](https://github.com/morluto/rea) |
-| `figma-generate-design` | The pinned [OpenAI skills copy](https://github.com/openai/skills/tree/main/skills/.curated/figma-generate-design), matching the local installation. The installer also adds `figma-use`, which it references. Figma workflows need a client with the [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/). |
-
-Install specific skills or target specific clients when needed.
-
-```sh
-python3 install.py --list
-python3 install.py --client claude muse --skill unslop astra-frontend-design
-```
+| `figma-generate-design` and `figma-use` | Snapshots from the [OpenAI skills collection at the installed revision](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated), including the original Figma license files. Install both together. Figma workflows need the [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/). |
 
 ## Add or update skills
 
-Add a folder like `skills/my-skill/` with a [`SKILL.md` that declares its name and description](https://agentskills.io/specification). Keep any scripts, references, or assets it needs inside that folder. Commit and push the folder. The installer picks up new folders automatically.
-
-On another machine, pull and reinstall.
+To edit the collection, clone the repo with its pinned Astra submodule.
 
 ```sh
-git pull --ff-only
-python3 install.py --update
+git clone --recurse-submodules git@github.com:rajpandya737/agent-skills.git
 ```
 
-A normal install skips identical copies and reports differing ones. `--update` saves a differing copy in a `skill-backups/` folder next to that client's `skills/` folder before replacing it. The installer reports the backup path. If a skill appears twice, check for an earlier install in a client-specific folder such as `~/.codex/skills/`.
+Add a folder such as `skills/my-skill/` with a [`SKILL.md` that declares its name and description](https://agentskills.io/specification). Commit and push the folder. Rerun the install command above on each machine to pick up new and changed skills.
 
-To update a pinned upstream version, check out the desired commit in its submodule and commit the changed submodule pointer here.
+To install just one skill, add `--skill unslop` to the command. To preview the available skills, use `npx skills@1.10.1 add git@github.com:rajpandya737/agent-skills.git --list`.
