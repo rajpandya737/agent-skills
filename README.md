@@ -4,14 +4,15 @@ My personal Agent Skills collection. Each skill is a folder with a `SKILL.md` an
 
 ## Set up a new machine
 
-Install Git, the GitHub CLI, and Python 3.9 or later. Sign in to GitHub with an account that can access this private repo.
+Install Git and Python 3.9 or later. Use a GitHub SSH key or HTTPS credentials that already have access to this private repo.
 
 ```sh
-gh auth login
-gh repo clone rajpandya737/agent-skills
+git clone git@github.com:rajpandya737/agent-skills.git
 cd agent-skills
 python3 install.py
 ```
+
+If you use HTTPS, clone with `git clone https://github.com/rajpandya737/agent-skills.git`.
 
 On Windows, use `py -3 install.py` in PowerShell. The installer fetches the pinned upstream skills as needed and copies them into the following folders.
 
