@@ -35,7 +35,6 @@ These paths install skills for local clients. Cloud sessions and API integration
 | `unslop` | The local writing skill, kept in this repo. |
 | `astra-frontend-design` | The pinned [upstream frontend skill](https://github.com/Enixes/astra-frontend-design). It was written for Codex and Astra. Browser checks and image work depend on the tools available in the client. |
 | `reverse-engineer-anything` | The installed REA 6.7.0 skill, kept here with its [MIT license](skills/reverse-engineer-anything/LICENSE). Workflows that call REA need its separate CLI or MCP server and, for some formats, an analysis provider. [REA](https://github.com/morluto/rea) |
-| `figma-generate-design` and `figma-use` | Snapshots from the [OpenAI skills collection at the installed revision](https://github.com/openai/skills/tree/49f948faa9258a0c61caceaf225e179651397431/skills/.curated), including the original Figma license files. Install both together. Figma workflows need the [Figma MCP server](https://developers.figma.com/docs/figma-mcp-server/). |
 
 ## Add or update skills
 
