@@ -34,15 +34,15 @@ These paths install skills for local clients. Cloud sessions and API integration
 | --- | --- |
 | `review-loop` | Reviews a diff with the model that handled the preceding work, fixes verified bugs, and rechecks the fixes. Adapted from [Theo Browne's review loop](https://github.com/t3dotgg/tstack/blob/1a1d7b076a633d31a33b2f3b984b7f9a9351246d/skills/sol-loop/SKILL.md). |
 | `unslop` | The local writing skill, kept in this repo. |
-| `astra-frontend-design` | The pinned [upstream frontend skill](https://github.com/Enixes/astra-frontend-design). It was written for Codex and Astra. Browser checks and image work depend on the tools available in the client. |
+| `impeccable` | Frontend design, critique, and polish. Start with `$impeccable init` in Codex or `/impeccable init` in Claude Code. The skill launcher downloads its pinned engine on first use. [Upstream snapshot](https://github.com/pbakaus/impeccable/tree/d94baf8aebc4a470f0e81cddcb0795d7bf4b76a8/.agents/skills/impeccable) |
 | `reverse-engineer-anything` | The installed REA 6.7.0 skill, kept here with its [MIT license](skills/reverse-engineer-anything/LICENSE). Workflows that call REA need its separate CLI or MCP server and, for some formats, an analysis provider. [REA](https://github.com/morluto/rea) |
 
 ## Add or update skills
 
-To edit the collection, clone the repo with its pinned Astra submodule.
+To edit the collection, clone the repo.
 
 ```sh
-git clone --recurse-submodules git@github.com:rajpandya737/agent-skills.git
+git clone git@github.com:rajpandya737/agent-skills.git
 ```
 
 Add a folder such as `skills/my-skill/` with a [`SKILL.md` that declares its name and description](https://agentskills.io/specification). Commit and push the folder. Rerun the install command above on each machine to pick up new and changed skills.
