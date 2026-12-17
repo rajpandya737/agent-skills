@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "repository": "addyosmani/web-quality-skills",
+  "repository_url": "https://github.com/addyosmani/web-quality-skills",
+  "ref": "afa8da942115f2961fdbfa80807ea0b232ff6c00",
+  "path": "skills/performance",
+  "retrieved_at": "2026-11-27T03:45:13.814005+00:00",
+  "license": {
+    "spdx": "MIT",
+    "source_path": "LICENSE",
+    "source_url": "https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE",
+    "local_path": "LICENSE"
+  },
+  "source_files": [
+    {
+      "local_path": "SKILL.md",
+      "source_path": "skills/performance/SKILL.md",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/performance/SKILL.md",
+      "git_blob_sha1": "913a36c6ad869d530053f20fd05698804cb24e3e",
+      "sha256": "b0c220185d88c61f7770eb127d8facf86c86d2dd1fd82b86e15a4965a0137265",
+      "installed_sha256_at_import": "569f5ff62f3cfe22ccc9d7a0c74843815719dfcae3e0b6a9f633bd3e3bec1d25",
+      "installed_sha256": "335d431ec815a0e38f27117fbd270106561caf6a29f0d0ba542959d4d366ad97"
+    },
+    {
+      "local_path": "references/MEASUREMENT.md",
+      "source_path": "skills/performance/references/MEASUREMENT.md",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/performance/references/MEASUREMENT.md",
+      "git_blob_sha1": "1b15702d186016b9f0cf8e77cdff2c2d836e2313",
+      "sha256": "128f6f20c6c8fb55fcccd8b259cf680811022cf262dc55b03e9d623bcb555a99",
+      "installed_sha256_at_import": "128f6f20c6c8fb55fcccd8b259cf680811022cf262dc55b03e9d623bcb555a99",
+      "installed_sha256": "128f6f20c6c8fb55fcccd8b259cf680811022cf262dc55b03e9d623bcb555a99"
+    },
+    {
+      "local_path": "references/RUM.md",
+      "source_path": "skills/performance/references/RUM.md",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/performance/references/RUM.md",
+      "git_blob_sha1": "909f5d2c98ed506020b1860d69b1d2aa5674799c",
+      "sha256": "a2bdf660ecb23098afbadfb83254d39cef10c0da82938225f61271bad3f81b19",
+      "installed_sha256_at_import": "a2bdf660ecb23098afbadfb83254d39cef10c0da82938225f61271bad3f81b19",
+      "installed_sha256": "a2bdf660ecb23098afbadfb83254d39cef10c0da82938225f61271bad3f81b19"
+    },
+    {
+      "local_path": "LICENSE",
+      "source_path": "LICENSE",
+      "source_url": "https://raw.githubusercontent.com/addyosmani/web-quality-skills/afa8da942115f2961fdbfa80807ea0b232ff6c00/LICENSE",
+      "git_blob_sha1": "90715bb429f374dcc4e05c35535b049d3c077313",
+      "sha256": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3",
+      "installed_sha256_at_import": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3",
+      "installed_sha256": "c122223ac43e86421958e18623979942c21b642951e2e3736dcb63eff13587c3"
+    }
+  ],
+  "local_modifications": [
+    {
+      "file": "SKILL.md",
+      "reason": "Resolve two optional sibling-skill links without installing an additional skill; preserve the existing anchor.",
+      "replacement": {
+        "from": "../core-web-vitals/SKILL.md",
+        "to": "https://github.com/addyosmani/web-quality-skills/blob/afa8da942115f2961fdbfa80807ea0b232ff6c00/skills/core-web-vitals/SKILL.md",
+        "occurrences": 2
+      }
+    },
+    {
+      "file": "SKILL.md",
+      "reason": "Apply user-requested function-first engineering priorities before conflicting upstream defaults.",
+      "insertion": {
+        "location": "After YAML frontmatter and before the upstream body",
+        "text": "Apply [local engineering priorities](../frontend-ui-engineering/references/engineering-priorities.md) before the upstream guidance below. This user guidance governs conflicting upstream defaults, including aesthetic examples, arbitrary line-count splitting, and unnecessary installation suggestions.\n\n"
+      }
+    },
+    {
+      "file": "SKILL.md",
+      "reason": "Bundle the engineering priorities reference so this skill can be installed independently.",
+      "replacement": {
+        "from": "../frontend-ui-engineering/references/engineering-priorities.md",
+        "to": "references/engineering-priorities.md",
+        "occurrences": 1
+      }
+    }
+  ],
+  "local_references": [
+    {
+      "path": "references/engineering-priorities.md",
+      "sha256": "c9322374bcc453515b68b4784bbeb46075ff4b44799e5f273c0d6da295424631",
+      "origin": "User-requested local engineering guidance shared by the installed frontend skills",
+      "source_url": "https://github.com/ypatel2022/.agents/blob/2f98431218ad840f92cbade339bcf14614847dff/skills/frontend-ui-engineering/references/engineering-priorities.md"
+    }
+  ],
+  "local_updated_at": "2026-11-27T04:01:40.857209+00:00"
+}
